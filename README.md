@@ -7,7 +7,7 @@ A full-stack e-commerce platform featuring an intelligent AI shopping assistant,
 ### **AI Shopping Assistant**
 
 - Natural language product search and recommendations
-- State-of-the-art AI with 1M token context window
+- AI with 1M token context window
 - Advanced conversation memory and tool orchestration
 - AI-driven product suggestions based on user behavior
 
